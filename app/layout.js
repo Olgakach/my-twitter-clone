@@ -22,7 +22,9 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {children}
+        <header className="bg-gray-800 text-white p-8"> My second Project </header>
+        <main> {children} </main>
+        <footer className="bg-gray-800 text-xs text-white p-2"> © 2025 My Twitter Clone </footer>
       </body>
     </html>
   );
